@@ -26,3 +26,17 @@ pip install -r requirements.txt
 Create a .env file in the root directory to securely store your API key:
 YOUTUBE_API_KEY=your_api_key_here
 
+How to Run the Pipeline
+To execute the full end-to-end pipeline, run the main script:
+py main.py
+This will:
+
+Fetch data from YouTube.
+
+Save the raw output to data/raw/data.json.
+
+Transform and load the records into db/youtube_data.db.
+
+Running Analytical Queries
+To see the results of the analytical queries discussed in the assessment:
+py src/queries.py
